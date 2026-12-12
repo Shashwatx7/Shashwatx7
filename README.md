@@ -9,7 +9,7 @@ I'm a B.Tech student at IIT Roorkee learning to build **Python backends and RAG 
 Python · APIs (Apify, Gemini, Google Sheets) · BeautifulSoup · Git · HTML/CSS
 
 ### 🌱 Currently learning
-FastAPI, by building a Notes API. Next up: a RAG app that answers questions from documents.
+Python and FastAPI. Next up: a RAG app that answers questions from documents.
 
 ### 📫 Reach me
 🌐 [shashwatx.dev](https://shashwatx.dev) · ✉️ [hi@shashwatx.dev](mailto:hi@shashwatx.dev)
