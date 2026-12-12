@@ -1,10 +1,16 @@
-- 👋 Hi, I’m @Shashwatx7
-- 👀 I’m interested in coding and learning new things.
-- 🌱 I’m currently learning CSS, HTML and JS.
-- 😄 Pronouns: he/him
- 
+### Hi, I'm Shashwat 👋
 
-<!---
-Shashwatx7/Shashwatx7 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I build **Python automation and AI tools** that save agencies and businesses hours of manual work. B.Tech student at IIT Roorkee.
+
+#### 🚀 Featured project
+**[Lead Scraper & AI Enricher](https://github.com/Shashwatx7/lead-scraper)**: Google Maps search → emails → AI-personalised openers → Google Sheets, in one command.
+▶ [Watch the demo](https://youtu.be/your-video-id)
+
+#### 🛠️ What I work with
+Python · Web scraping (requests, BeautifulSoup) · APIs (Apify, Gemini, Google Sheets) · Git · HTML/CSS
+
+#### 🔨 Currently building
+An AI knowledge-base bot that answers questions from a company's own documents.
+
+#### 📫 Reach me
+🌐 [shashwatx.dev](https://shashwatx.dev)
