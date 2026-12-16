@@ -9,7 +9,7 @@ I'm a B.Tech student at IIT Roorkee learning to build **Python backends and RAG 
 Python · APIs (Apify, Gemini, Google Sheets) · BeautifulSoup · Git · HTML/CSS
 
 ### 🌱 Currently learning
-Python and FastAPI. Next up: a RAG app that answers questions from documents.
+Go, Docker and Kubernetes, so I can contribute to cloud native projects like Meshery.
 
 ### 📫 Reach me
 🌐 [shashwatx.dev](https://shashwatx.dev) · ✉️ [hi@shashwatx.dev](mailto:hi@shashwatx.dev)
